@@ -199,17 +199,20 @@ type SessionInfoDto struct {
 // core-subset endpoints need them; see BaseItemDto in the OpenAPI schema for
 // the full set.
 type BaseItem struct {
-	ID             string            `json:"Id"`
-	Name           *string           `json:"Name,omitempty"`
-	ServerID       *string           `json:"ServerId,omitempty"`
-	Type           *string           `json:"Type,omitempty"`
-	Overview       *string           `json:"Overview,omitempty"`
-	DateCreated    *time.Time        `json:"DateCreated,omitempty"`
-	ParentID       *string           `json:"ParentId,omitempty"`
-	ProviderIDs    map[string]string `json:"ProviderIds,omitempty"`
-	UserData       *UserItemDataDto  `json:"UserData,omitempty"`
-	MediaSources   []MediaSourceInfo `json:"MediaSources,omitempty"`
-	ProductionYear *int              `json:"ProductionYear,omitempty"`
+	ID                string            `json:"Id"`
+	Name              *string           `json:"Name,omitempty"`
+	ServerID          *string           `json:"ServerId,omitempty"`
+	Type              *string           `json:"Type,omitempty"`
+	Overview          *string           `json:"Overview,omitempty"`
+	DateCreated       *time.Time        `json:"DateCreated,omitempty"`
+	ParentID          *string           `json:"ParentId,omitempty"`
+	ProviderIDs       map[string]string `json:"ProviderIds,omitempty"`
+	UserData          *UserItemDataDto  `json:"UserData,omitempty"`
+	MediaSources      []MediaSourceInfo `json:"MediaSources,omitempty"`
+	ProductionYear    *int              `json:"ProductionYear,omitempty"`
+	IndexNumber       *int              `json:"IndexNumber,omitempty"`
+	IndexNumberEnd    *int              `json:"IndexNumberEnd,omitempty"`
+	ParentIndexNumber *int              `json:"ParentIndexNumber,omitempty"`
 }
 
 // MediaSourceInfo describes a single media version of an item. Fields are
